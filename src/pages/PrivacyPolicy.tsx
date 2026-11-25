@@ -1,24 +1,12 @@
 "use client";
 import React from "react";
 import { Shield } from "lucide-react";
-import { Helmet } from "react-helmet-async";
 import SiteHeader from "../components/SiteHeader";
 import SiteFooter from "../components/SiteFooter";
 
 export default function PrivacyPolicy() {
   return (
     <>
-      <Helmet>
-        <title>Privacy Policy | NearWe - Your Local Community App</title>
-        <meta name="description" content="Read NearWe's comprehensive privacy policy. Learn how we collect, use, and protect your personal data when using our local events and community discovery app." />
-        <meta name="keywords" content="privacy policy, data protection, nearwe, local events, community app" />
-        <meta property="og:title" content="Privacy Policy | NearWe" />
-        <meta property="og:description" content="Read NearWe's comprehensive privacy policy and learn about our data protection practices." />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://nearwe.in/privacy" />
-        <meta name="robots" content="index, follow" />
-        <meta name="canonical" content="https://nearwe.in/privacy" />
-      </Helmet>
       <div className="bg-white text-slate-900 min-h-screen">
       <SiteHeader />
       <div className="border-b border-slate-200 bg-gradient-to-b from-blue-50/70 to-white">

@@ -4,7 +4,6 @@ import { useEffect, useState } from "react";
 import { ArrowRight, CalendarClock, FileSpreadsheet, FolderSync, Laptop, LayoutTemplate, Video, Workflow } from "lucide-react";
 import { CtaBand, DownloadButtons, LoveWall, MacWin, Pricing, WayyoShell } from "./wayyo/wayyoShared";
 
-const SEO_DESCRIPTION = "Meet Wayyo, your personal AI automation tool for Windows. Build visual workflows, use local AI, organise documents, and create reports. Free for now.";
 
 /** Lets visitors drag the floating hero windows around (desktop only). */
 function useDraggableFloats() {
@@ -170,26 +169,10 @@ export default function Wayyo() {
     return (
         <WayyoShell>
             <Helmet>
-                <meta name="robots" content="index, follow, max-image-preview:large" />
                 <meta name="application-name" content="Wayyo" />
                 <meta name="theme-color" content="#3559C7" />
                 <link rel="icon" type="image/png" href="/wayyo-icon-cobalt.png" />
-                <meta property="og:image" content="https://nearwe.in/wayyo-og-cobalt.png" />
-                <meta property="og:image:width" content="1200" />
-                <meta property="og:image:height" content="630" />
-                <meta property="og:image:alt" content="Wayyo, your personal AI automation tool for Windows" />
-                <meta name="twitter:card" content="summary_large_image" />
-                <meta name="twitter:image" content="https://nearwe.in/wayyo-og-cobalt.png" />
-                <script type="application/ld+json">{JSON.stringify({
-                    "@context": "https://schema.org",
-                    "@type": "SoftwareApplication",
-                    name: "Wayyo",
-                    url: "https://nearwe.in/wayyo",
-                    description: SEO_DESCRIPTION,
-                    applicationCategory: "UtilitiesApplication",
-                    operatingSystem: "Windows 10 and newer, x64",
-                    offers: { "@type": "Offer", price: "0", priceCurrency: "INR", description: "Free for now", url: "https://nearwe.in/wayyo" },
-                })}</script>
+                {/* SoftwareApplication JSON-LD lives in src/utils/routeMetadata.json (pre-rendered at build). */}
             </Helmet>
 
             <section className="wy-hero" id="download">

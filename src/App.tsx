@@ -41,11 +41,7 @@ const App = () => {
   useEffect(() => {
     const favicon = document.querySelector("link[rel='icon']") as HTMLLinkElement;
     if (favicon) favicon.href = "/favicon.ico";
-
-    document.title =
-      window.location.pathname.replace(/\/+$/, "") === "/wayyo"
-        ? "Wayyo | Your Personal AI Automation Tool for Windows"
-        : "NearWe";
+    // Page titles are managed per route by <RouteMetadata />.
   }, []);
 
   return (

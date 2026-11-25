@@ -82,17 +82,7 @@ const toneClasses: Record<string, string> = {
 export default function NearWeApp() {
     return (
         <div className="min-h-screen overflow-hidden bg-white text-slate-900">
-            <Helmet>
-                <title>NearWe App | Discover Local Events & Community</title>
-                <meta
-                    name="description"
-                    content="Discover nearby events, meet people who share your interests, host plans, and build real connections with the NearWe app."
-                />
-                <meta property="og:title" content="NearWe App | Discover Local Events & Community" />
-                <meta
-                    property="og:description"
-                    content="Find your next event, meet your local community, and make plans happen with NearWe."
-                />
+            <Helmet>
                 <meta name="theme-color" content="#ffffff" />
             </Helmet>
 

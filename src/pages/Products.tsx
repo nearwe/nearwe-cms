@@ -1,4 +1,3 @@
-import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
 import { ArrowRight, Bot, MapPin, Workflow } from "lucide-react";
 import SiteHeader from "../components/SiteHeader";
@@ -43,13 +42,6 @@ const tone: Record<string, { tile: string }> = {
 export default function Products() {
     return (
         <main className="min-h-screen bg-white text-slate-900">
-            <Helmet>
-                <title>Products | NearWe Labs</title>
-                <meta name="description" content="Explore products built by NearWe Labs: NearWe App, Vestora AI and Wayyo, a Windows desktop automation workspace." />
-                <meta property="og:title" content="Products by NearWe Labs" />
-                <meta property="og:description" content="Community, AI and desktop automation products built by NearWe Labs." />
-                <link rel="canonical" href="https://nearwe.in/products" />
-            </Helmet>
             <SiteHeader />
 
             <section className="border-b border-slate-200 bg-gradient-to-b from-blue-50/70 to-white px-4 pb-16 pt-36 sm:px-6">

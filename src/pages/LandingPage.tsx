@@ -510,22 +510,7 @@ export default function NearWeLandingPage() {
         <>
             <style>{styles}</style>
             <Helmet>
-                <title>NearWe Labs - IT Consulting, Services & SaaS Products</title>
-                <meta
-                    name="description"
-                    content="NearWe Labs is an IT consulting, IT services, and SaaS product company building web apps, mobile apps, cloud systems, and AI products."
-                />
-                <meta name="keywords" content="NearWe Labs, IT consulting, web development, mobile apps, AI products, SaaS, Indore" />
-                <meta property="og:title" content="NearWe Labs - IT Services & Products" />
-                <meta
-                    property="og:description"
-                    content="NearWe Labs delivers IT consulting, development, cloud & AI products including NearWe App and Vestora AI."
-                />
-                <meta property="og:type" content="website" />
-                <meta property="og:url" content="https://nearwe.in" />
-                <meta name="twitter:card" content="summary_large_image" />
                 <meta name="theme-color" content="#ffffff" />
-                <link rel="canonical" href="https://nearwe.in" />
                 <link rel="preconnect" href="https://fonts.googleapis.com" />
                 <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
                 <link

@@ -1,0 +1,44 @@
+{
+  "siteUrl": "https://www.nearwe.in",
+  "siteName": "NearWe Labs",
+  "defaultImage": "/logo-bg-trans.png",
+  "defaultImageAlt": "NearWe Labs logo",
+  "locale": "en_IN",
+  "siteJsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "@id": "https://www.nearwe.in/#organization",
+      "name": "NearWe Labs",
+      "alternateName": "NearWe",
+      "url": "https://www.nearwe.in/",
+      "logo": "https://www.nearwe.in/logo-bg-trans.png",
+      "email": "support@nearwe.in",
+      "description": "NearWe Labs is a software and product studio in Indore, India building custom software, CRM and CMS platforms, web and mobile apps, and AI products such as NearWe, Vestora AI and Wayyo.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Indore",
+        "addressRegion": "Madhya Pradesh",
+        "postalCode": "452001",
+        "addressCountry": "IN"
+      },
+      "areaServed": "Worldwide",
+      "knowsAbout": ["Custom software development", "CRM development", "CMS development", "Mobile app development", "Web development", "Cloud and DevOps", "AI products"],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "support@nearwe.in",
+        "availableLanguage": ["English", "Hindi"]
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "@id": "https://www.nearwe.in/#website",
+      "name": "NearWe Labs",
+      "url": "https://www.nearwe.in/",
+      "inLanguage": "en-IN",
+      "publisher": { "@id": "https://www.nearwe.in/#organization" }
+    }
+  ]
+}

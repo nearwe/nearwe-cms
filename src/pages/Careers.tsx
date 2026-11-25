@@ -2,7 +2,6 @@
 
 import React, { useState, useEffect, useRef } from "react";
 import { useNavigate } from "react-router-dom";
-import { Helmet } from "react-helmet-async";
 import SiteHeader from "../components/SiteHeader";
 import SiteFooter from "../components/SiteFooter";
 import {
@@ -274,10 +273,6 @@ export default function CareersPage() {
     return (
         <>
             <style>{styles}</style>
-            <Helmet>
-                <title>Careers — NearWe | Join Our Team</title>
-                <meta name="description" content="Join NearWe and help build the future of local communities. Open roles in design, mobile, and backend engineering." />
-            </Helmet>
 
             <div className="bg-white text-slate-900 overflow-x-hidden min-h-screen">
 

@@ -1,24 +1,12 @@
 "use client";
 import React from "react";
 import { FileText } from "lucide-react";
-import { Helmet } from "react-helmet-async";
 import SiteHeader from "../components/SiteHeader";
 import SiteFooter from "../components/SiteFooter";
 
 export default function TermsAndConditions() {
   return (
     <>
-      <Helmet>
-        <title>Terms & Conditions | NearWe - Local Community App</title>
-        <meta name="description" content="Read NearWe's complete Terms & Conditions. Understand our community guidelines, user responsibilities, and policies for using our local events app." />
-        <meta name="keywords" content="terms and conditions, terms of service, nearwe, user agreement, community guidelines" />
-        <meta property="og:title" content="Terms & Conditions | NearWe" />
-        <meta property="og:description" content="NearWe Terms & Conditions - understand our community guidelines and user policies." />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://nearwe.in/terms" />
-        <meta name="robots" content="index, follow" />
-        <meta name="canonical" content="https://nearwe.in/terms" />
-      </Helmet>
       <div className="bg-white text-slate-900 min-h-screen">
       <SiteHeader />
       <div className="border-b border-slate-200 bg-gradient-to-b from-blue-50/70 to-white">

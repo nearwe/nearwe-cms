@@ -1,90 +1,183 @@
 {
   "/": {
-    "title": "NearWe Labs | Services, Software & Products",
-    "description": "NearWe Labs builds custom software, CRM and CMS platforms, mobile apps, and digital products for businesses."
+    "title": "NearWe Labs | Custom Software, Apps & AI Products",
+    "description": "NearWe Labs is an Indore-based IT services and product studio building custom software, CRM and CMS platforms, web and mobile apps, and AI products.",
+    "h1": "NearWe Labs — custom software, apps and AI products",
+    "summary": "NearWe Labs is a technology studio in Indore, India. We build custom software, CRM and CMS platforms, web and mobile apps, cloud systems and AI products for businesses, and we ship our own products: the NearWe community app, Vestora AI and Wayyo."
   },
   "/aboutus": {
-    "title": "About NearWe Labs | Technology & Product Studio",
-    "description": "Learn about NearWe Labs, our team, and how we build useful digital products and software for businesses."
+    "title": "About NearWe Labs | Software & Product Studio in Indore",
+    "description": "Meet NearWe Labs, a software and product studio from Indore, India. Learn about our team, our mission and how we build useful digital products for businesses.",
+    "h1": "About NearWe Labs",
+    "summary": "NearWe Labs is a software and product studio based in Indore, Madhya Pradesh. We design and build client software and our own products, including the NearWe local community app, Vestora AI and Wayyo."
   },
   "/services": {
-    "title": "Services | NearWe Labs",
-    "description": "Explore NearWe Labs services for web and mobile development, CRM, CMS, cloud, DevOps, design, and custom software."
+    "title": "Software Development Services | NearWe Labs",
+    "description": "NearWe Labs services: web and mobile app development, CRM and CMS platforms, cloud and DevOps, UI/UX design and custom software built for your business.",
+    "h1": "Software development services",
+    "summary": "Web and mobile app development, CRM and CMS platforms, cloud and DevOps, UI/UX design and custom business software from NearWe Labs."
   },
   "/companyservices": {
-    "title": "Custom Software Development Services | NearWe Labs",
-    "description": "Build web platforms, mobile apps, CRM and CMS systems, cloud infrastructure, and custom business software with NearWe Labs."
+    "title": "Custom Software Development Company | NearWe Labs",
+    "description": "Hire NearWe Labs to build web platforms, mobile apps, CRM and CMS systems, cloud infrastructure and custom business software, from first idea to launch.",
+    "h1": "Custom software development for businesses",
+    "summary": "NearWe Labs builds web platforms, mobile apps, CRM and CMS systems, cloud infrastructure and custom software for businesses, from discovery and design through development, launch and support."
   },
   "/nearwe-app": {
-    "title": "NearWe App | Local Events & Community",
-    "description": "Discover local events, connect with your community, and find things to do nearby with the NearWe app."
+    "title": "NearWe App | Discover Local Events & Community",
+    "description": "Discover nearby events, meet people who share your interests, host plans and build real connections with the NearWe app for Android and iOS.",
+    "h1": "NearWe — discover local events and your community",
+    "summary": "NearWe is a free Android and iOS app for finding events nearby, meeting people who share your interests, hosting your own plans and chatting with attendees.",
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MobileApplication",
+        "name": "NearWe",
+        "url": "https://www.nearwe.in/nearwe-app",
+        "description": "Discover nearby events, meet people who share your interests and host plans with the NearWe app.",
+        "applicationCategory": "SocialNetworkingApplication",
+        "operatingSystem": "Android, iOS",
+        "installUrl": [
+          "https://play.google.com/store/apps/details?id=com.pp2053.nearwe",
+          "https://apps.apple.com/app/nearwe/id6760259527"
+        ],
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" },
+        "publisher": { "@id": "https://www.nearwe.in/#organization" }
+      }
+    ]
   },
   "/wayyo": {
-    "title": "Wayyo | Your Personal AI Automation Tool for Windows",
-    "description": "Meet Wayyo, your personal AI automation tool for Windows. Build visual workflows, use local AI, organise documents, and create reports. Free for now."
+    "title": "Wayyo | Personal AI Automation Tool for Windows",
+    "description": "Meet Wayyo, your personal AI automation tool for Windows. Build visual workflows, use local AI, organise documents and create reports. Free for now.",
+    "h1": "Wayyo — your personal AI automation tool for Windows",
+    "summary": "Wayyo is a Windows desktop app for building visual automation workflows with local AI, organising documents and turning CSV data into XLSX reports. It is free for now.",
+    "image": "/wayyo-og-cobalt.png",
+    "imageAlt": "Wayyo, your personal AI automation tool for Windows",
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Wayyo",
+        "url": "https://www.nearwe.in/wayyo",
+        "description": "Personal AI automation tool for Windows: visual workflows, local AI, document library and CSV to XLSX reports.",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Windows 10 and newer, x64",
+        "image": "https://www.nearwe.in/wayyo-og-cobalt.png",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR", "description": "Free for now", "url": "https://www.nearwe.in/wayyo" },
+        "publisher": { "@id": "https://www.nearwe.in/#organization" }
+      }
+    ]
   },
   "/wayyo/features": {
-    "title": "Features | Wayyo — AI Automation for Windows",
-    "description": "Visual workflows, local AI, 24 templates, document library, CSV to XLSX reports, schedules and triggers — everything Wayyo does on your Windows PC."
+    "title": "Wayyo Features | AI Workflow Automation for Windows",
+    "description": "Visual workflows, local AI, 24 templates, a document library, CSV to XLSX reports, schedules and triggers: everything Wayyo does on your Windows PC.",
+    "h1": "Wayyo features",
+    "summary": "Visual workflow builder, local AI, 24 ready-made templates, a document library, CSV to XLSX reports, schedules and triggers — all running on your Windows PC.",
+    "image": "/wayyo-og-cobalt.png",
+    "imageAlt": "Wayyo, your personal AI automation tool for Windows"
   },
   "/wayyo/meetings": {
-    "title": "AI Meetings (Coming Soon) | Wayyo",
-    "description": "Unlimited video calls, one-click recording, live AI transcripts in any language and Minutes of Meeting on the fly — coming soon to Wayyo."
+    "title": "Wayyo AI Meetings (Coming Soon) | Transcripts & Minutes",
+    "description": "Unlimited video calls, one-click recording, live AI transcripts in any language and Minutes of Meeting generated on the fly. Coming soon to Wayyo.",
+    "h1": "Wayyo AI Meetings — coming soon",
+    "summary": "Unlimited video calls, one-click recording, live AI transcripts in any language and automatic Minutes of Meeting, coming soon to Wayyo.",
+    "image": "/wayyo-og-cobalt.png",
+    "imageAlt": "Wayyo, your personal AI automation tool for Windows"
   },
   "/wayyo/faq": {
-    "title": "FAQ | Wayyo",
-    "description": "Answers about Wayyo: pricing, free for now, Mac availability, local AI, offline use, templates and requirements."
+    "title": "Wayyo FAQ | Pricing, Local AI, Offline Use & More",
+    "description": "Answers about Wayyo: pricing and free access, Mac availability, local AI, offline use, workflow templates and system requirements for Windows.",
+    "h1": "Wayyo FAQ",
+    "summary": "Common questions about Wayyo: pricing, Mac availability, local AI, offline use, templates and system requirements.",
+    "image": "/wayyo-og-cobalt.png",
+    "imageAlt": "Wayyo, your personal AI automation tool for Windows"
   },
   "/products": {
-    "title": "Products | NearWe Labs",
-    "description": "Explore NearWe Labs products: NearWe for local communities, Vestora AI for market intelligence, and Wayyo for desktop automation."
+    "title": "Products by NearWe Labs | NearWe, Vestora AI & Wayyo",
+    "description": "Explore products built by NearWe Labs: the NearWe app for local communities, Vestora AI for portfolio intelligence and Wayyo for Windows automation.",
+    "h1": "Products by NearWe Labs",
+    "summary": "NearWe for local events and communities, Vestora AI for AI portfolio intelligence, and Wayyo for AI automation on Windows."
   },
   "/portfolio": {
-    "title": "Portfolio | NearWe Labs",
-    "description": "Explore client work and products from NearWe Labs, including custom CRM, CMS, and business software."
+    "title": "Portfolio | Custom CRM, CMS & Software by NearWe Labs",
+    "description": "See client work and products from NearWe Labs, including custom CRM and CMS platforms, business software, mobile apps and AI tools.",
+    "h1": "NearWe Labs portfolio",
+    "summary": "Client work and products from NearWe Labs, including custom CRM and CMS platforms, business software, mobile apps and AI tools."
   },
   "/contact": {
-    "title": "Contact NearWe Labs",
-    "description": "Contact NearWe Labs for client projects, software development, partnerships, support, and business enquiries."
+    "title": "Contact NearWe Labs | Project Enquiries & Support",
+    "description": "Contact NearWe Labs in Indore for software projects, partnerships, product support and business enquiries. Email support@nearwe.in to get started.",
+    "h1": "Contact NearWe Labs",
+    "summary": "For software projects, partnerships, product support and business enquiries, email support@nearwe.in. NearWe Labs is based in Indore, Madhya Pradesh, India.",
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "ContactPage",
+        "url": "https://www.nearwe.in/contact",
+        "name": "Contact NearWe Labs",
+        "about": { "@id": "https://www.nearwe.in/#organization" }
+      }
+    ]
   },
   "/terms": {
     "title": "Terms & Conditions | NearWe Labs",
-    "description": "Read the terms and conditions for using NearWe websites, apps, products, and services."
+    "description": "Read the terms and conditions for using NearWe websites, apps, products and services, including user responsibilities and community guidelines.",
+    "h1": "Terms & Conditions",
+    "summary": "The terms and conditions for using NearWe websites, apps, products and services."
   },
   "/advertise": {
-    "title": "Advertise with NearWe",
-    "description": "Explore advertising opportunities with NearWe and connect your brand with local communities."
+    "title": "Advertise with NearWe | Reach Local Audiences",
+    "description": "Advertise your business on the NearWe local community app. Reach nearby users through map ads, social feed placements and home screen banners.",
+    "h1": "Advertise with NearWe",
+    "summary": "Reach nearby users on the NearWe app with map ads, social feed placements and home screen banners."
   },
   "/privacy": {
-    "title": "Privacy Policy | NearWe Labs",
-    "description": "Read how NearWe handles personal information across its websites, apps, and services."
+    "title": "Privacy Policy | NearWe Labs Apps & Websites",
+    "description": "Read how NearWe Labs collects, uses and protects personal information across the NearWe app, Wayyo, Vestora AI and our websites and services.",
+    "h1": "Privacy Policy",
+    "summary": "How NearWe Labs collects, uses and protects personal information across its websites, apps and services."
   },
   "/child-safety": {
-    "title": "Child Safety | NearWe",
-    "description": "Learn about NearWe's child safety standards, reporting process, and user protection policies."
+    "title": "Child Safety Standards | NearWe",
+    "description": "Learn about NearWe's child safety standards, how to report concerns, and the policies we use to protect young people on our community app.",
+    "h1": "Child Safety Standards",
+    "summary": "NearWe's child safety standards, reporting process and user protection policies."
   },
   "/email-drafter": {
-    "title": "Email Drafter | NearWe Labs",
-    "description": "Draft clear business emails and messages with the NearWe Labs email drafting tool."
+    "title": "AI Email Drafter | Free Tool by NearWe Labs",
+    "description": "Draft clear, professional business emails and messages in seconds with the free NearWe Labs email drafting tool. Pick a tone and send.",
+    "h1": "Email Drafter",
+    "summary": "Draft clear business emails and messages with the NearWe Labs email drafting tool."
   },
   "/vestora-ai": {
-    "title": "Vestora AI | Market Intelligence",
-    "description": "Explore Vestora AI for market analysis, portfolio insights, risk context, and decision support."
+    "title": "Vestora AI | AI Portfolio Intelligence for Investors",
+    "description": "Vestora AI analyses your portfolio against market signals and sends reasoned Buy, Sell or Hold ideas to WhatsApp for one-tap approval. Nothing runs without you.",
+    "h1": "Vestora AI — AI portfolio intelligence",
+    "summary": "Vestora AI continuously analyses your portfolio against market signals and sends reasoned Buy, Sell or Hold recommendations to WhatsApp for one-tap approval. Nothing executes without you."
   },
   "/vestora-ai/demo": {
-    "title": "Vestora AI Demo | NearWe Labs",
-    "description": "Explore an interactive demo of Vestora AI market intelligence and portfolio analysis tools."
+    "title": "Vestora AI Demo | AI Portfolio Intelligence by NearWe",
+    "description": "Try an interactive demo of Vestora AI: portfolio analysis, market signals and human-in-the-loop trade approvals over WhatsApp, built by NearWe Labs.",
+    "h1": "Vestora AI demo",
+    "summary": "An interactive demo of Vestora AI portfolio analysis and human-in-the-loop WhatsApp trade approvals."
   },
   "/vestore_ai/demo": {
-    "title": "Vestora AI Demo | NearWe Labs",
-    "description": "Explore an interactive demo of Vestora AI market intelligence and portfolio analysis tools."
+    "title": "Vestora AI Demo | AI Portfolio Intelligence by NearWe",
+    "description": "Try an interactive demo of Vestora AI: portfolio analysis, market signals and human-in-the-loop trade approvals over WhatsApp, built by NearWe Labs.",
+    "h1": "Vestora AI demo",
+    "summary": "An interactive demo of Vestora AI portfolio analysis and human-in-the-loop WhatsApp trade approvals.",
+    "canonical": "/vestora-ai/demo",
+    "noindex": true
   },
   "/careers": {
-    "title": "Careers | NearWe Labs",
-    "description": "Explore career opportunities and join the team building software and products at NearWe Labs."
+    "title": "Careers at NearWe Labs | Jobs in Indore",
+    "description": "Join NearWe Labs and help build software and products used by real communities. See open roles in design, mobile and backend engineering.",
+    "h1": "Careers at NearWe Labs",
+    "summary": "Open roles at NearWe Labs in design, mobile and backend engineering."
   },
   "/login": {
     "title": "Sign In | NearWe",
-    "description": "Sign in to your NearWe account."
+    "description": "Sign in to your NearWe account.",
+    "noindex": true
   }
 }

@@ -1,6 +1,5 @@
 import React, { useEffect, useRef, useState } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
-import { Helmet } from "react-helmet-async";
 import {
   ArrowRight,
   TrendingUp,
@@ -338,21 +337,6 @@ export default function VestoraAI() {
 
   return (
     <>
-      <Helmet>
-        <title>Vestora AI — AI Portfolio Intelligence for Indian Investors | Nearwe Labs</title>
-        <meta
-          name="description"
-          content="Vestora AI continuously analyzes your portfolio against market signals and sends reasoned Buy/Sell/Hold recommendations to WhatsApp for one-tap approval — nothing executes without you."
-        />
-        <meta property="og:title" content="Vestora AI by Nearwe Labs" />
-        <meta
-          property="og:description"
-          content="AI-powered portfolio intelligence with human-in-the-loop WhatsApp trade approval."
-        />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://nearwe.in/vestora-ai" />
-        <meta name="robots" content="index, follow" />
-      </Helmet>
 
       <div className="min-h-screen bg-white text-slate-900 antialiased overflow-x-hidden">
         {/* ============================== NAV ============================== */}

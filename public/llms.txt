@@ -1,0 +1,33 @@
+# NearWe Labs
+
+> NearWe Labs is a software and product studio based in Indore, Madhya Pradesh, India. It builds custom software, CRM and CMS platforms, web and mobile apps, cloud systems and AI products for businesses, and publishes its own products: the NearWe community app, Vestora AI and Wayyo.
+
+Contact: support@nearwe.in
+
+## Services
+
+- [Custom software development](https://www.nearwe.in/companyservices): web platforms, mobile apps, CRM and CMS systems, cloud infrastructure and custom business software, from discovery to launch and support.
+- [Services overview](https://www.nearwe.in/services): web and mobile development, CRM, CMS, cloud and DevOps, UI/UX design.
+- [Portfolio](https://www.nearwe.in/portfolio): client work and products, including custom CRM and CMS platforms.
+
+## Products
+
+- [NearWe app](https://www.nearwe.in/nearwe-app): free Android and iOS app for discovering local events, meeting people with shared interests and hosting plans.
+- [Wayyo](https://www.nearwe.in/wayyo): personal AI automation tool for Windows with visual workflows, local AI, a document library and CSV to XLSX reports. Free for now.
+- [Wayyo features](https://www.nearwe.in/wayyo/features): full feature list, templates, schedules and triggers.
+- [Wayyo FAQ](https://www.nearwe.in/wayyo/faq): pricing, Mac availability, local AI, offline use and requirements.
+- [Vestora AI](https://www.nearwe.in/vestora-ai): AI portfolio intelligence that sends reasoned Buy, Sell or Hold recommendations to WhatsApp for one-tap human approval.
+- [All products](https://www.nearwe.in/products)
+
+## Company
+
+- [About NearWe Labs](https://www.nearwe.in/aboutus)
+- [Careers](https://www.nearwe.in/careers)
+- [Contact](https://www.nearwe.in/contact)
+- [Advertise on NearWe](https://www.nearwe.in/advertise)
+
+## Policies
+
+- [Privacy Policy](https://www.nearwe.in/privacy)
+- [Terms & Conditions](https://www.nearwe.in/terms)
+- [Child Safety Standards](https://www.nearwe.in/child-safety)

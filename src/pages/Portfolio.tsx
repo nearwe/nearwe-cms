@@ -1,4 +1,3 @@
-import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
 import { ArrowDownRight, ArrowRight, Bot, BriefcaseBusiness, Building2, Code2, Database, MapPin, Workflow } from "lucide-react";
 import { clients } from "../components/ClientsCarousel";
@@ -41,13 +40,6 @@ const products = [
 export default function Portfolio() {
     return (
         <main className="min-h-screen overflow-hidden bg-white text-slate-900">
-            <Helmet>
-                <title>Portfolio | NearWe Labs</title>
-                <meta name="description" content="Explore custom CRM, CMS, business software, and products built by NearWe Labs." />
-                <meta property="og:title" content="Portfolio | NearWe Labs" />
-                <meta property="og:description" content="Custom software, client work, and products from NearWe Labs." />
-                <link rel="canonical" href="https://nearwe.in/portfolio" />
-            </Helmet>
 
             <SiteHeader />
             <div className="border-b border-slate-200 bg-gradient-to-b from-blue-50/70 to-white px-4 pt-36 sm:px-6">

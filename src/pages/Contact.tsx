@@ -1,5 +1,4 @@
 import React from "react";
-import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
 import { ArrowRight, BriefcaseBusiness, Mail, Phone, UsersRound } from "lucide-react";
 import SiteHeader from "../components/SiteHeader";
@@ -20,17 +19,6 @@ const Contact = () => {
 
   return (
     <>
-      <Helmet>
-        <title>Contact NearWe - Get in Touch with Our Team</title>
-        <meta name="description" content="Contact NearWe for support, partnerships, or advertising inquiries. Get help from our team for any questions about our local events and community app." />
-        <meta name="keywords" content="contact us, support, nearwe, customer service, partnerships, advertising" />
-        <meta property="og:title" content="Contact NearWe" />
-        <meta property="og:description" content="Get in touch with NearWe for support, partnerships, or advertising opportunities." />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://nearwe.in/contact" />
-        <meta name="robots" content="index, follow" />
-        <meta name="canonical" content="https://nearwe.in/contact" />
-      </Helmet>
     <div className="min-h-screen bg-white text-slate-900">
       <SiteHeader />
       <section className="border-b border-slate-200 bg-gradient-to-b from-blue-50/70 to-white px-4 sm:px-6 pt-32 pb-20">

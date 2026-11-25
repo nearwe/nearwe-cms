@@ -2,7 +2,6 @@
 
 import React, { useState, useEffect } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
-import { Helmet } from "react-helmet-async";
 import {
     Globe,
     Smartphone,
@@ -324,14 +323,6 @@ export default function ServicesPage() {
 
     return (
         <>
-            <Helmet>
-                <title>NearWe Services - Company & App</title>
-                <meta name="description" content="Explore NearWe's company development services and app features including event discovery, community connect, smart recommendations, and more." />
-                <meta property="og:title" content="NearWe Services - Company & App" />
-                <meta property="og:type" content="website" />
-                <meta property="og:url" content="https://nearwe.in/services" />
-                <meta name="robots" content="index, follow" />
-            </Helmet>
 
             <div className="bg-white text-slate-900 font-sans min-h-screen overflow-hidden">
                 <SiteHeader />

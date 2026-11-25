@@ -2,9 +2,27 @@ User-agent: *
 Allow: /
 Disallow: /cms
 Disallow: /cms/
+Disallow: /login
+Disallow: /vestore_ai/
+
+# AI search and assistant crawlers: allowed, so NearWe Labs can be cited in AI answers.
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /cms
+Disallow: /cms/
+Disallow: /login
 
 # Explicitly allow Google's app-ads.txt crawler.
 User-agent: Google-adstxt
 Disallow:
 
-Sitemap: https://nearwe.in/sitemap.xml
+Sitemap: https://www.nearwe.in/sitemap.xml
