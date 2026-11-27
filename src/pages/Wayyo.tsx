@@ -154,6 +154,50 @@ function DashboardMock() {
     );
 }
 
+const barCommands = [
+    { text: "sort my downloads by type", reply: "moved 14 files into 5 folders ✓" },
+    { text: "set a timer for 25 minutes", reply: "timer set · 25:00 ✓" },
+    { text: "summarise invoice.pdf", reply: "3 items · total ₹48,200 · due 20 nov ✓" },
+];
+
+/** Light-theme preview of the wayyo top bar: docked to the top-centre of the screen, rainbow glow underneath. */
+function TopBarMock() {
+    const [i, setI] = useState(0);
+    const [typed, setTyped] = useState(barCommands[0].text.length);
+    const [done, setDone] = useState(true);
+    useEffect(() => {
+        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+        let n = 0, t = 0;
+        const cmd = barCommands[i].text;
+        setDone(false); setTyped(0);
+        const tick = () => {
+            n += 1; setTyped(n);
+            if (n < cmd.length) t = window.setTimeout(tick, 55);
+            else t = window.setTimeout(() => { setDone(true); t = window.setTimeout(() => setI((x) => (x + 1) % barCommands.length), 2200); }, 700);
+        };
+        t = window.setTimeout(tick, 500);
+        return () => window.clearTimeout(t);
+    }, [i]);
+    const cmd = barCommands[i];
+    return (
+        <div className="wy-desk">
+            <div className={`wy-topbar${done ? " is-done" : ""}`}>
+                <div className="wy-topbar-row">
+                    <img src="/logo-bg-trans.png" alt="" />
+                    <p>{cmd.text.slice(0, typed)}<i className="wy-caret" /></p>
+                    <span className="wy-topbar-mic" aria-hidden="true">🎙</span>
+                </div>
+                <div className="wy-topbar-meta">
+                    {done ? <b>{cmd.reply}</b> : <span>listening…</span>}
+                    <small>ctrl + space</small>
+                </div>
+                <span className="wy-topbar-glow" />
+            </div>
+            <div className="wy-desk-icons">{["pdf", "xlsx", "img"].map((x) => <span key={x}><Folder />{x}</span>)}</div>
+        </div>
+    );
+}
+
 const quickFeatures = [
     { icon: Workflow, title: "visual workflows", line: "drag, connect, run. no code needed." },
     { icon: Laptop, title: "local ai", line: "an ai buddy that runs fully on your pc." },
@@ -185,7 +229,10 @@ export default function Wayyo() {
             </section>
 
             <section className="wy-showcase">
-                <MacWin title="wayyo.exe" caption="wayyo-dashboard.png" className="wy-win-hero">
+                <figure className="wy-topbar-fig">
+                    <TopBarMock />
+                </figure>
+                <MacWin title="wayyo.exe" className="wy-win-hero">
                     <DashboardMock />
                 </MacWin>
             </section>

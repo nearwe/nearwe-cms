@@ -149,6 +149,25 @@ export const wyStyles = `
 .wy-dash-list .is-running .dot{background:#28c840;box-shadow:0 0 0 4px #28c84033;animation:wy-pulse 1.2s ease-in-out infinite}
 .wy-dash-list .is-running em{background:var(--blue);color:#fff}
 @keyframes wy-pulse{50%{box-shadow:0 0 0 7px #28c84000}}
+.wy-topbar-fig{margin:0 0 56px}
+.wy-topbar-fig figcaption{text-align:center;font-size:11px;color:var(--soft);margin-top:10px}
+.wy-desk{position:relative;height:230px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:radial-gradient(120% 90% at 20% 110%,#dfe8ff 0,transparent 60%),radial-gradient(90% 80% at 95% 100%,#ffe6ef 0,transparent 55%),#f7f7f5;box-shadow:0 18px 50px -24px #0003}
+.wy-topbar{position:absolute;top:0;left:50%;transform:translateX(-50%);width:min(560px,86%);background:#fff;border:1px solid #e7e7e4;border-top:0;border-radius:0 0 16px 16px;padding:12px 14px 14px;box-shadow:0 14px 34px -16px #3559c744;animation:wy-drop .7s cubic-bezier(.2,.9,.3,1.2) both}
+.wy-topbar-row{display:flex;align-items:center;gap:10px}
+.wy-topbar-row img{height:20px;width:auto}
+.wy-topbar-row p{flex:1;margin:0;font-size:14px;color:#1b1b1b;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wy-caret{display:inline-block;width:1.5px;height:15px;background:var(--blue);margin-left:2px;vertical-align:-2px;animation:wy-blink 1s steps(1) infinite}
+.wy-topbar-mic{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--blue-soft);font-size:13px}
+.wy-topbar-meta{display:flex;justify-content:space-between;align-items:center;margin-top:8px;font-size:11px;color:var(--muted)}
+.wy-topbar-meta b{font-weight:500;color:#18794e}
+.wy-topbar-meta small{font:10px ui-monospace,Consolas,monospace;padding:2px 6px;border:1px solid var(--line);border-radius:5px;background:#fafaf9}
+.wy-topbar-glow{position:absolute;left:14px;right:14px;bottom:0;height:2px;border-radius:2px;background:linear-gradient(90deg,#4f7bff,#a259ff,#ff4fa3,#ff8a3d,#ffd23f,#3ddc84,#4f7bff);background-size:200% 100%;animation:wy-glow 2.4s linear infinite;transition:filter .3s}
+.wy-topbar-glow::after{content:"";position:absolute;inset:-6px -4px;background:inherit;filter:blur(9px);opacity:.55}
+.wy-topbar.is-done .wy-topbar-glow{background:#28c840;animation:none}
+.wy-desk-icons{position:absolute;left:18px;bottom:16px;display:flex;gap:16px;font-size:10px;color:#555}
+.wy-desk-icons span{display:grid;justify-items:center;gap:4px}
+@keyframes wy-drop{from{transform:translate(-50%,-110%)}}
+@keyframes wy-glow{to{background-position:-200% 0}}
 .wy-dash-note{text-align:right;font-size:9px;color:var(--soft);margin:8px 0 0}
 
 /* quick features */
@@ -348,6 +367,7 @@ export const wyStyles = `
 .wy-hero{padding:70px 16px 44px}
 .wy-dl{flex-direction:column;align-items:center}
 .wy-showcase{padding:0 12px 60px}
+.wy-desk{height:190px}.wy-topbar{width:92%}.wy-topbar-row p{font-size:12px}.wy-topbar-fig{margin-bottom:36px}
 .wy-dash{grid-template-columns:1fr}.wy-dash aside{display:none}
 .wy-quick,.wy-pricing{padding-left:16px;padding-right:16px}
 .wy-quick-grid,.wy-feat-grid,.wy-perks{grid-template-columns:1fr}
