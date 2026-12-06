@@ -207,10 +207,43 @@ const quickFeatures = [
     { icon: CalendarClock, title: "schedules & triggers", line: "runs on time, or the moment a file lands." },
 ];
 
+function TeachFormPreview({ name, playing, replay = false }: { name: string; playing: boolean; replay?: boolean }) {
+    const [elapsed, setElapsed] = useState(0);
+    const [reducedMotion] = useState(() => window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+    useEffect(() => {
+        if (!playing || reducedMotion) return;
+        const timer = window.setInterval(() => setElapsed((time) => Math.min(time + 80, 7200)), 80);
+        return () => window.clearInterval(timer);
+    }, [playing, reducedMotion]);
+    const time = reducedMotion || (!playing && elapsed === 0) ? 7200 : elapsed;
+    const nameActive = time >= 800 && time < 3400;
+    const companyActive = time >= 3600 && time < 5400;
+    const saved = time >= 6500;
+    const typedName = name.slice(0, Math.max(0, Math.floor((time - 1100) / (2100 / Math.max(name.length, 1)))));
+    const typedCompany = "NearWe".slice(0, Math.max(0, Math.floor((time - 3900) / 160)));
+    return (
+        <div className={`wy-teach-form${saved ? " is-saved" : ""}`}>
+            <span>Name<b className={nameActive ? "is-typing" : undefined}>{typedName}<i aria-hidden="true" /></b></span>
+            <span>Company<b className={companyActive ? "is-typing" : undefined}>{typedCompany}<i aria-hidden="true" /></b></span>
+            <span className={`wy-teach-form-submit${time >= 6000 ? " is-clicked" : ""}`}>
+                {saved ? <Check size={13} aria-hidden="true" /> : <MousePointer2 size={13} aria-hidden="true" />}
+                {saved ? (replay ? "Updated contact saved" : "Contact saved") : "Save contact"}
+            </span>
+            {playing && !reducedMotion && !saved && <span className={`wy-teach-cursor ${time < 3400 ? "at-name" : time < 5400 ? "at-company" : "at-save"}`} aria-hidden="true">
+                <MousePointer2 size={24} fill="white" />
+                {((time >= 800 && time < 1200) || (time >= 3600 && time < 4000) || time >= 6000) && <i key={time < 3400 ? "name" : time < 5400 ? "company" : "save"} />}
+                <em>{replay ? "Wayyo" : "You"}</em>
+            </span>}
+            <small className="wy-teach-form-note" aria-live="polite">{saved ? "Saved in this illustrative preview" : replay ? "Wayyo repeats your reviewed steps" : "Teach Mode captures your actions"}</small>
+        </div>
+    );
+}
+
 function TeachMode() {
     const [stage, setStage] = useState(0);
     const [playing, setPlaying] = useState(false);
     const [name, setName] = useState("Priya Shah");
+    const [previewRun, setPreviewRun] = useState(0);
     useEffect(() => {
         if (!playing) return;
         const timer = window.setTimeout(() => {
@@ -218,7 +251,7 @@ function TeachMode() {
             else setPlaying(false);
         }, 8000);
         return () => window.clearTimeout(timer);
-    }, [playing, stage]);
+    }, [playing, stage, previewRun]);
 
     return (
         <section className="wy-teach" id="teach-mode" aria-labelledby="teach-mode-title">
@@ -228,7 +261,7 @@ function TeachMode() {
                 <h2 id="teach-mode-title">Teach Wayyo once.<br /><span>Save time every time.</span></h2>
                 <p>Turn repetitive desktop tasks into reusable workflows. Start Teach Mode, perform your task, then review and save the steps Wayyo captures. Update the details whenever you need and run it again.</p>
                 <p className="wy-teach-captures">Captures clicks, entered text and keyboard shortcuts as editable steps.</p>
-                <button type="button" className="wy-teach-watch" aria-controls="teach-mode-preview" onClick={() => { setStage(0); setPlaying(true); }}>
+                <button type="button" className="wy-teach-watch" aria-controls="teach-mode-preview" onClick={() => { setStage(0); setPreviewRun((run) => run + 1); setPlaying(true); }}>
                     <Play size={15} aria-hidden="true" /> {playing ? "Restart Teach Mode preview" : "Watch Teach Mode"}
                 </button>
                 <small className="wy-teach-privacy"><ShieldCheck size={15} aria-hidden="true" /> Password field text is never recorded.</small>
@@ -244,12 +277,12 @@ function TeachMode() {
                                 </button>
                             ))}
                         </div>
-                        <div className="wy-teach-scene" aria-live="polite">
+                        <div className="wy-teach-scene">
                             {stage === 0 ? <>
                                 <span className="wy-teach-tag">1 / Show your task</span>
                                 <h3>Do it once, just like you always do.</h3>
                                 <p>Fill in a contact form while Teach Mode captures the actions.</p>
-                                <div className="wy-teach-form"><span>Name<b>Alex Morgan</b></span><span>Company<b>NearWe</b></span><span className="wy-teach-form-submit"><MousePointer2 size={13} aria-hidden="true" /> Click: Save contact</span></div>
+                                <TeachFormPreview key={`show-${previewRun}`} name="Alex Morgan" playing={playing} />
                             </> : stage === 1 ? <>
                                 <span className="wy-teach-tag">2 / Review the steps</span>
                                 <h3>Your actions, now an editable workflow.</h3>
@@ -259,7 +292,7 @@ function TeachMode() {
                                 <span className="wy-teach-tag">3 / Run it again</span>
                                 <h3>Same task. Updated details.</h3>
                                 <p>The saved workflow repeats the steps with your reviewed values.</p>
-                                <div className="wy-teach-result"><span><Check size={22} aria-hidden="true" /></span><b>{name.trim() || "New contact"}</b><small>NearWe · contact saved in this preview</small></div>
+                                <TeachFormPreview key={`replay-${previewRun}`} name={name.trim() || "New contact"} playing={playing} replay />
                             </>}
                         </div>
                         <div className="wy-teach-demo-footer"><span>{playing ? "Playing · 24-second preview" : "Explore each step above"}</span>{playing && <button type="button" onClick={() => setPlaying(false)}>Pause preview</button>}</div>

@@ -207,9 +207,22 @@ export const wyStyles = `
 .wy-teach-tag{font-size:10px;font-weight:600;color:var(--blue)}
 .wy-teach-scene h3{font-size:17px;line-height:1.3;letter-spacing:-.02em;margin:12px 0 8px}
 .wy-teach-scene p{font-size:12px;line-height:1.6;color:var(--muted);margin:0 0 16px}
-.wy-teach-form{display:grid;gap:10px}
+.wy-teach-form{position:relative;display:grid;gap:10px}
 .wy-teach-form>span{display:grid;gap:5px;font-size:10px;color:var(--muted)}
-.wy-teach-form b{font-size:12px;font-weight:500;color:var(--ink);padding:9px;border:1px solid var(--line);border-radius:6px}
+.wy-teach-form b{display:flex;align-items:center;min-height:36px;font-size:12px;font-weight:500;color:var(--ink);padding:9px;border:1px solid var(--line);border-radius:6px;overflow-wrap:anywhere;transition:border-color .2s,box-shadow .2s}
+.wy-teach-form b.is-typing{border-color:#7e9bec;box-shadow:0 0 0 3px #3559c712}
+.wy-teach-form b i{display:none}
+.wy-teach-form b.is-typing i{display:inline-block;width:1px;height:14px;margin-left:2px;background:var(--blue);animation:wy-blink .7s steps(1) infinite;flex:none}
+.wy-teach-form .wy-teach-cursor{position:absolute;display:block;z-index:2;pointer-events:none;left:78%;top:0;color:#17254a;transition:left .65s ease-in-out,top .65s ease-in-out;filter:drop-shadow(0 2px 2px #0002)}
+.wy-teach-form .wy-teach-cursor.at-name{left:42%;top:30px}
+.wy-teach-form .wy-teach-cursor.at-company{left:50%;top:90px}
+.wy-teach-form .wy-teach-cursor.at-save{left:63%;top:137px}
+.wy-teach-cursor em{position:absolute;left:19px;top:23px;padding:3px 7px;border-radius:4px;background:var(--blue);color:#fff;font:500 9px Inter,sans-serif}
+.wy-teach-cursor>i{position:absolute;left:-10px;top:-10px;width:28px;height:28px;border:2px solid #6f91ee;border-radius:50%;animation:wy-teach-click .5s ease-out both}
+@keyframes wy-teach-click{from{transform:scale(.3);opacity:1}to{transform:scale(1.7);opacity:0}}
+.wy-teach-form .wy-teach-form-submit.is-clicked{background:#e3f6ea;color:#18794e}
+.wy-teach-form-note{font-size:9px;color:var(--muted);line-height:1.5}
+@media(prefers-reduced-motion:reduce){.wy-teach-form b,.wy-teach-form .wy-teach-cursor{transition:none}.wy-teach-form b.is-typing i{animation:none}}
 .wy-teach-form .wy-teach-form-submit{display:flex;align-items:center;justify-content:center;gap:6px;padding:9px;border-radius:6px;background:var(--blue-soft);color:var(--blue)}
 .wy-teach-steps{padding:0 0 0 21px;margin:0;font-size:12px;color:#444}
 .wy-teach-steps li{padding:7px 0 7px 4px;border-bottom:1px solid #eee}
