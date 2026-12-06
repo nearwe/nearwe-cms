@@ -1,7 +1,7 @@
 import { Link, useLocation } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import { useEffect, useState } from "react";
-import { ArrowRight, CalendarClock, FileSpreadsheet, FolderSync, Laptop, LayoutTemplate, Video, Workflow } from "lucide-react";
+import { ArrowRight, CalendarClock, Check, FileSpreadsheet, FolderSync, Laptop, LayoutTemplate, MousePointer2, Play, ShieldCheck, Video, Workflow } from "lucide-react";
 import { CtaBand, DownloadButtons, LoveWall, MacWin, Pricing, WayyoShell } from "./wayyo/wayyoShared";
 
 
@@ -207,6 +207,70 @@ const quickFeatures = [
     { icon: CalendarClock, title: "schedules & triggers", line: "runs on time, or the moment a file lands." },
 ];
 
+function TeachMode() {
+    const [stage, setStage] = useState(0);
+    const [playing, setPlaying] = useState(false);
+    const [name, setName] = useState("Priya Shah");
+    useEffect(() => {
+        if (!playing) return;
+        const timer = window.setTimeout(() => {
+            if (stage < 2) setStage(stage + 1);
+            else setPlaying(false);
+        }, 8000);
+        return () => window.clearTimeout(timer);
+    }, [playing, stage]);
+
+    return (
+        <section className="wy-teach" id="teach-mode" aria-labelledby="teach-mode-title">
+            <div className="wy-teach-copy">
+                <span className="wy-pill wy-teach-badge">New feature just landed</span>
+                <p className="wy-teach-intro">Introducing Wayyo Teach Mode</p>
+                <h2 id="teach-mode-title">Teach Wayyo once.<br /><span>Save time every time.</span></h2>
+                <p>Turn repetitive desktop tasks into reusable workflows. Start Teach Mode, perform your task, then review and save the steps Wayyo captures. Update the details whenever you need and run it again.</p>
+                <p className="wy-teach-captures">Captures clicks, entered text and keyboard shortcuts as editable steps.</p>
+                <button type="button" className="wy-teach-watch" aria-controls="teach-mode-preview" onClick={() => { setStage(0); setPlaying(true); }}>
+                    <Play size={15} aria-hidden="true" /> {playing ? "Restart Teach Mode preview" : "Watch Teach Mode"}
+                </button>
+                <small className="wy-teach-privacy"><ShieldCheck size={15} aria-hidden="true" /> Password field text is never recorded.</small>
+            </div>
+            <div className="wy-teach-demo" id="teach-mode-preview">
+                <MacWin title="wayyo / teach mode">
+                    <div className="wy-teach-preview">
+                        <div className="wy-teach-status"><span><MousePointer2 size={14} aria-hidden="true" /> contact workflow</span><small>Illustrative preview</small></div>
+                        <div className="wy-teach-tabs" role="group" aria-label="Preview steps">
+                            {["Show your task", "Review the steps", "Run it again"].map((label, index) => (
+                                <button key={label} type="button" aria-pressed={stage === index} onClick={() => { setPlaying(false); setStage(index); }}>
+                                    <span>{index + 1}</span>{label}
+                                </button>
+                            ))}
+                        </div>
+                        <div className="wy-teach-scene" aria-live="polite">
+                            {stage === 0 ? <>
+                                <span className="wy-teach-tag">1 / Show your task</span>
+                                <h3>Do it once, just like you always do.</h3>
+                                <p>Fill in a contact form while Teach Mode captures the actions.</p>
+                                <div className="wy-teach-form"><span>Name<b>Alex Morgan</b></span><span>Company<b>NearWe</b></span><span className="wy-teach-form-submit"><MousePointer2 size={13} aria-hidden="true" /> Click: Save contact</span></div>
+                            </> : stage === 1 ? <>
+                                <span className="wy-teach-tag">2 / Review the steps</span>
+                                <h3>Your actions, now an editable workflow.</h3>
+                                <p>Review the captured steps and update the name for the next run.</p>
+                                <ol className="wy-teach-steps"><li>Click the Name field</li><li><label htmlFor="teach-preview-name">Enter text <input id="teach-preview-name" value={name} maxLength={60} onChange={(event) => setName(event.target.value)} /></label></li><li>Enter company: NearWe</li><li>Click Save contact</li></ol>
+                            </> : <>
+                                <span className="wy-teach-tag">3 / Run it again</span>
+                                <h3>Same task. Updated details.</h3>
+                                <p>The saved workflow repeats the steps with your reviewed values.</p>
+                                <div className="wy-teach-result"><span><Check size={22} aria-hidden="true" /></span><b>{name.trim() || "New contact"}</b><small>NearWe · contact saved in this preview</small></div>
+                            </>}
+                        </div>
+                        <div className="wy-teach-demo-footer"><span>{playing ? "Playing · 24-second preview" : "Explore each step above"}</span>{playing && <button type="button" onClick={() => setPlaying(false)}>Pause preview</button>}</div>
+                    </div>
+                </MacWin>
+                <p className="wy-teach-support">Works with supported Windows app controls. Some steps may need adjustment.</p>
+            </div>
+        </section>
+    );
+}
+
 export default function Wayyo() {
     useDraggableFloats();
     useHashScroll();
@@ -256,6 +320,7 @@ export default function Wayyo() {
                 </div>
             </section>
 
+            <TeachMode />
             <LoveWall />
             <Pricing />
             <CtaBand />

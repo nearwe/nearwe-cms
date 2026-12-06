@@ -183,6 +183,49 @@ export const wyStyles = `
 .wy-quick-more a{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:500;padding:9px 16px;border-radius:999px;border:1px solid var(--frame);background:#fff;transition:transform .2s,box-shadow .2s}
 .wy-quick-more a:hover{transform:translateY(-1px);box-shadow:0 8px 18px -8px #0004}
 
+/* teach mode launch */
+.wy-teach{max-width:1060px;margin:0 auto 90px;padding:32px 28px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:40px;background:linear-gradient(135deg,#edf2ff,#fff 70%);border:1px solid #cbd6f3;border-radius:24px;scroll-margin-top:70px}
+.wy-teach .wy-teach-badge{background:var(--blue);border-color:var(--blue);color:#fff}
+.wy-teach-intro{font-size:12px!important;font-weight:600;color:var(--blue)!important;margin:22px 0 10px!important}
+.wy-teach h2{font-size:clamp(30px,3.6vw,43px);font-weight:600;letter-spacing:-.045em;line-height:1.1;margin:0 0 20px}
+.wy-teach h2 span{color:var(--blue)}
+.wy-teach-copy>p{font-size:14px;line-height:1.7;color:#555;margin:0 0 16px}
+.wy-teach-copy .wy-teach-captures{font-size:12px;color:var(--muted)}
+.wy-teach-watch{display:inline-flex;align-items:center;gap:8px;border:1px solid #2747a8;border-radius:999px;padding:12px 18px;background:var(--blue);color:#fff;font:600 13px Inter,sans-serif;cursor:pointer;transition:background .2s}
+.wy-teach-watch:hover{background:#2747a8}
+.wy-teach-privacy{display:flex;align-items:center;gap:6px;font-size:11px;color:#526450;margin-top:16px;line-height:1.5}
+.wy-teach-demo{min-width:0}
+.wy-teach-preview{padding:18px;background:#fafbfe}
+.wy-teach-status{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:20px}
+.wy-teach-status>span{display:flex;align-items:center;gap:6px;font-size:12px;font-weight:600}
+.wy-teach-status>small{font-size:9px;color:var(--muted);text-align:right}
+.wy-teach-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:18px}
+.wy-teach-tabs button{display:flex;align-items:center;gap:5px;padding:8px 5px;background:#fff;border:1px solid var(--line);border-radius:8px;font:500 10px Inter,sans-serif;color:#555;cursor:pointer;text-align:left}
+.wy-teach-tabs button[aria-pressed=true]{color:var(--blue);border-color:#9bb0eb;background:var(--blue-soft)}
+.wy-teach-tabs button>span{display:grid;place-items:center;width:17px;height:17px;border-radius:50%;background:#f0f2f7;font-size:9px;flex:none}
+.wy-teach-scene{min-height:285px;padding:18px;background:#fff;border:1px solid var(--line);border-radius:12px}
+.wy-teach-tag{font-size:10px;font-weight:600;color:var(--blue)}
+.wy-teach-scene h3{font-size:17px;line-height:1.3;letter-spacing:-.02em;margin:12px 0 8px}
+.wy-teach-scene p{font-size:12px;line-height:1.6;color:var(--muted);margin:0 0 16px}
+.wy-teach-form{display:grid;gap:10px}
+.wy-teach-form>span{display:grid;gap:5px;font-size:10px;color:var(--muted)}
+.wy-teach-form b{font-size:12px;font-weight:500;color:var(--ink);padding:9px;border:1px solid var(--line);border-radius:6px}
+.wy-teach-form .wy-teach-form-submit{display:flex;align-items:center;justify-content:center;gap:6px;padding:9px;border-radius:6px;background:var(--blue-soft);color:var(--blue)}
+.wy-teach-steps{padding:0 0 0 21px;margin:0;font-size:12px;color:#444}
+.wy-teach-steps li{padding:7px 0 7px 4px;border-bottom:1px solid #eee}
+.wy-teach-steps label{display:flex;align-items:center;gap:8px}
+.wy-teach-steps input{width:100%;min-width:0;padding:6px 8px;border:1px solid #9bb0eb;border-radius:5px;font:inherit;color:var(--blue);background:#f7f9ff}
+.wy-teach-steps input:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.wy-teach-result{display:grid;justify-items:center;gap:10px;padding:18px 0;text-align:center}
+.wy-teach-result>span{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:#e3f6ea;color:#18794e}
+.wy-teach-result b{font-size:15px;overflow-wrap:anywhere;max-width:100%}
+.wy-teach-result small{font-size:11px;color:var(--muted)}
+.wy-teach-demo-footer{display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:28px;margin-top:10px;font-size:10px;color:var(--muted)}
+.wy-teach-demo-footer button{border:0;background:none;color:var(--blue);font:inherit;text-decoration:underline;cursor:pointer;padding:4px}
+.wy-teach-support{font-size:10px;line-height:1.6;color:var(--muted);margin:14px 4px 0;text-align:center}
+@media(max-width:800px){.wy-teach{margin:0 24px 70px;padding:26px;grid-template-columns:1fr;gap:28px}.wy-teach-copy{max-width:540px}.wy-teach-scene{min-height:285px}}
+@media(max-width:420px){.wy-teach{margin-inline:16px;padding:20px 14px}.wy-teach-preview{padding:12px}.wy-teach-tabs button{flex-direction:column;text-align:center;font-size:9px}.wy-teach-scene{padding:14px}}
+
 /* love wall */
 .wy-love{position:relative;padding:80px 24px 70px;background:#f2f2f0;border-block:1px solid var(--line);text-align:center;overflow:hidden}
 .wy-love-head{display:flex;align-items:center;justify-content:center;gap:28px;margin:22px auto 54px;max-width:1200px;white-space:nowrap}
